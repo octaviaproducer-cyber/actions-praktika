@@ -1,0 +1,13 @@
+name: Info
+
+on: push
+
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: System information
+        run: |
+          whoami
+          pwd
+          ls -la
